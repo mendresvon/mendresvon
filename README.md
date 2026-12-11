@@ -22,11 +22,3 @@ RFID door access and room lighting for a dorm. ESP32 firmware talks MQTT to an E
 
 **[AGV line follower](https://github.com/mendresvon/agv-line-follower)** · Intelligent Robotics team project, 2026\
 Arduino Uno firmware for a line-following vehicle with a 200 Hz PD steering loop, junction handling, and ultrasonic obstacle bypass in progress.
-
-## Stack
-
-- **Languages:** Python, C/C++, JavaScript, TypeScript, SQL
-- **AI / ML:** PyTorch, Hugging Face Transformers, LoRA, fastai, OpenCV
-- **Web & backend:** React, Node.js, Express, FastAPI, MongoDB, Redis
-- **Cloud & DevOps:** Docker, GCP Cloud Run, GitHub Actions, Linux, Git
-- **Embedded & IoT:** ESP32, Arduino, MQTT
