@@ -2,7 +2,7 @@
 
 Computer Science student at STUST in Tainan, Taiwan. Class of 2027, ranked #1 in an all-Mandarin CS program.
 
-[Portfolio](https://von-mendres-portfolio.vercel.app) · [Resume](https://von-mendres-portfolio.vercel.app/resume) · [LinkedIn](https://www.linkedin.com/in/vonmendres/) · [Email](mailto:mendresvon@gmail.com)
+[Portfolio](https://vonmendres.com) · [Resume](https://vonmendres.com/resume) · [LinkedIn](https://www.linkedin.com/in/vonmendres/) · [Email](mailto:mendresvon@gmail.com)
 
 I like building things end to end: models and the apps that serve them, web backends and the pipelines that deploy them, and firmware for small robots and sensors.
 
